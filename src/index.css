@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@200;300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --brand-gold: #D4AF37;
+    --brand-nude: #EAD9C9;
+    --brand-cream: #F9F6F0;
+    --brand-black: #0A0A0A;
+    --brand-muted: #6B6B6B;
+    --brand-soft: #4A4A4A;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF;
+    color: #0A0A0A;
+    font-family: 'Outfit', 'Helvetica Neue', sans-serif;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    background: #0A0A0A;
+    color: #D4AF37;
+}
+
+.font-serif-display {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+}
+
+.font-body {
+    font-family: 'Outfit', sans-serif;
+}
+
+.overline {
+    font-family: 'Outfit', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.24em;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #D4AF37;
+}
+
+/* Floating WhatsApp pulse */
+@keyframes wa-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+    70% { box-shadow: 0 0 0 18px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+.wa-pulse {
+    animation: wa-pulse 2.2s infinite;
+}
+
+/* Gold shimmer underline for nav */
+.gold-underline {
+    position: relative;
+}
+.gold-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 1px;
+    background: #D4AF37;
+    transition: width 400ms ease;
+}
+.gold-underline:hover::after {
+    width: 100%;
+}
+
+/* Map grayscale for luxury minimal feel */
+.map-luxe iframe {
+    filter: grayscale(100%) contrast(115%) brightness(0.98);
+    transition: filter 600ms ease;
+}
+.map-luxe:hover iframe {
+    filter: grayscale(0%) contrast(100%) brightness(1);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #F9F6F0;
+}
+::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 0;
+}
+
+/* Marquee */
+@keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+}
+.marquee-track {
+    animation: marquee 40s linear infinite;
+}
+
+/* Elegant shimmer separator */
+.gold-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+}
+
+/* Image hover frame */
+.hover-zoom { overflow: hidden; }
+.hover-zoom img {
+    transition: transform 1200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.hover-zoom:hover img {
+    transform: scale(1.06);
+}
+
+@layer base {
+    :root {
+        --background: 0 0% 100%;
+        --foreground: 0 0% 3.9%;
+        --card: 0 0% 100%;
+        --card-foreground: 0 0% 3.9%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 0 0% 3.9%;
+        --primary: 0 0% 9%;
+        --primary-foreground: 0 0% 98%;
+        --secondary: 0 0% 96.1%;
+        --secondary-foreground: 0 0% 9%;
+        --muted: 0 0% 96.1%;
+        --muted-foreground: 0 0% 45.1%;
+        --accent: 0 0% 96.1%;
+        --accent-foreground: 0 0% 9%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 30 30% 85%;
+        --input: 30 30% 85%;
+        --ring: 0 0% 3.9%;
+        --radius: 0rem;
+    }
+}
+
+@layer base {
+    body {
+        @apply bg-background text-foreground;
+    }
+}

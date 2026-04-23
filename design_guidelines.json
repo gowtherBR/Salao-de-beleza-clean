@@ -1,0 +1,93 @@
+{
+  "theme": "light",
+  "archetype": "Archetype 5: Jewel & Luxury (Modified to High-End Nude/Gold/Black)",
+  "colors": {
+    "primary": "#D4AF37",
+    "primary_foreground": "#FFFFFF",
+    "secondary": "#EAD9C9",
+    "secondary_foreground": "#0A0A0A",
+    "background": "#FFFFFF",
+    "foreground": "#0A0A0A",
+    "muted": "#F9F6F0",
+    "muted_foreground": "#6B6B6B",
+    "border": "#EAD9C9",
+    "card": "#FFFFFF",
+    "card_foreground": "#0A0A0A",
+    "accent": "#0A0A0A",
+    "accent_foreground": "#FFFFFF"
+  },
+  "typography": {
+    "heading_font": "Cormorant Garamond",
+    "body_font": "Outfit",
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl font-light tracking-tighter leading-[1.1]",
+      "h2": "text-4xl sm:text-5xl lg:text-6xl font-light tracking-tight leading-[1.2]",
+      "h3": "text-2xl sm:text-3xl font-light leading-snug",
+      "h4": "text-xl sm:text-2xl font-normal",
+      "body": "text-base lg:text-lg font-light leading-relaxed text-[#4A4A4A]",
+      "overline": "text-xs sm:text-sm uppercase tracking-[0.2em] font-medium text-[#D4AF37]"
+    }
+  },
+  "layout_and_spacing": {
+    "section_padding": "py-24 lg:py-32",
+    "container": "max-w-7xl mx-auto px-6 lg:px-8",
+    "hero_concept": "Asymmetrical split. Left side: Generous padding, massive serif headline 'Realce sua beleza...', delicate overline, minimal solid CTA. Right side: Edge-to-edge tall portrait editorial image taking up the right 40-50% of the screen. Avoid generic centered text over a dark image.",
+    "services_grid": "Staggered 'Bento' layout. grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-16. Even columns are pushed down using 'mt-0 lg:mt-16' to break the boxy 'slop grid' feel. No standard cards. Just elegant typography, a 1px top border (border-[#EAD9C9]), and subtle Lucide icons (strokeWidth={1}).",
+    "gallery_layout": "Editorial masonry grid. Mix of 'col-span-1 row-span-1' and 'col-span-1 row-span-2' items to create varied heights. Very tight gap (gap-1 or gap-2).",
+    "border_radius": "rounded-none or absolute minimal rounded-sm (2px) to maintain the sharp, high-end editorial feel."
+  },
+  "components": {
+    "buttons": "Flat background. No rounded corners (rounded-none). Primary: bg-[#0A0A0A] text-white hover:bg-[#D4AF37] transition-colors duration-500. Elegant padding: px-8 py-4. Floating WhatsApp button should be rounded-full with bg-[#25D366] text-white and a subtle pulse animation.",
+    "navigation": "Crystal Glassmorphism: backdrop-blur-xl bg-white/80, 1px border-b border-[#EAD9C9]/50. Logo centered, links distributed elegantly.",
+    "icons": "lucide-react, strokeWidth={1} or {1.5}. Do not use filled or heavy icons."
+  },
+  "motion": {
+    "global": "Install and use 'lenis' for buttery smooth momentum scrolling.",
+    "reveals": "Framer motion: initial={{ opacity: 0, y: 40 }}, whileInView={{ opacity: 1, y: 0 }}, transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}. Viewport={{ once: true, margin: '-100px' }}.",
+    "hover_effects": "Images scale up slightly (scale: 1.05) inside an overflow-hidden container on hover. Buttons use slow 500ms color fades."
+  },
+  "media": {
+    "hero_image": {
+      "url": "https://images.pexels.com/photos/33251207/pexels-photo-33251207.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Elegant beauty portrait with gold makeup accents",
+      "category": "Hero right column"
+    },
+    "about_image": {
+      "url": "https://images.pexels.com/photos/7195812/pexels-photo-7195812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Luxurious salon interior",
+      "category": "About section editorial image"
+    },
+    "gallery_images": [
+      {
+        "url": "https://images.unsplash.com/photo-1760551937661-cfcd23dcf7d1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwbWFrZXVwJTIwcG9ydHJhaXQlMjB3b21hbnxlbnwwfHx8fDE3NzY5MTA4NjN8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Elegant makeup",
+        "category": "Gallery square"
+      },
+      {
+        "url": "https://images.pexels.com/photos/29624010/pexels-photo-29624010.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Bride hair makeup",
+        "category": "Gallery tall"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1619596663253-a296b155aae8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGRldGFpbHN8ZW58MHx8fHwxNzc2OTEwODYzfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Makeup brushes aesthetic",
+        "category": "Gallery square"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762373349045-c2decd4ec3f3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwbWFuaWN1cmUlMjBuYWlsc3xlbnwwfHx8fDE3NzY5MTA4NzB8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Elegant manicure",
+        "category": "Gallery tall"
+      }
+    ]
+  },
+  "specific_instructions_for_main_agent": [
+    "You must add Google Fonts: Cormorant Garamond (400, 500, 600) and Outfit (300, 400, 500) to the project.",
+    "Install `lenis` (@studio-freight/lenis) for smooth scrolling. It's crucial for the premium feel.",
+    "Use `framer-motion` for all scroll reveal animations.",
+    "Do NOT use standard Shadcn cards with shadows and borders for the services or about sections. Use raw HTML/Tailwind for the bento grids and staggered layouts to maintain the custom, non-template look.",
+    "Ensure the pre-footer CTA section uses the dark theme (`bg-[#0A0A0A]`) with gold (`text-[#D4AF37]`) and white text to create strong visual contrast from the previous lighter sections.",
+    "Implement the floating WhatsApp button using fixed positioning in the bottom right corner with a subtle CSS pulse animation.",
+    "Embed the Google Map in the contact section, applying a CSS filter (`filter: grayscale(100%) contrast(120%)`) so it matches the luxury minimal aesthetic rather than the default bright Google Maps colors.",
+    "Add `data-testid` to all interactive and key informational elements."
+  ]
+}
